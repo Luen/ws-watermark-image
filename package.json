@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "eslint": "^10.17.0",
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.1.15"
   },
   "packageManager": "pnpm@12.8.1",
   "engines": {
